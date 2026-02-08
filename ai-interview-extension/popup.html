@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Interview Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2>🎙️ AI Interview Assistant</h2>
+
+  <div class="container">
+    <button id="start-record">Start Listening</button>
+    <button id="stop-record" disabled>Stop</button>
+    <p id="status">Press "Start" to begin listening...</p>
+
+    <div id="question-box"></div>
+    <div id="answer-box"></div>
+
+    <label><input type="checkbox" id="autoSpeak" /> Auto speak answer</label>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
